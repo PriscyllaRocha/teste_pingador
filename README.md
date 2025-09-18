@@ -45,7 +45,4 @@ Agora você pode iniciar o servidor local para ver o seu projeto em ação.
 
 ```sh
 python3 manage.py runserver
-```
-
-Após executar este comando, o servidor estará disponível"# teste_pingador"  git init git add README.md git commit -m "primeiro commit" git branch -M main git remote add origin https://github.com/PriscyllaRocha/teste_pingador.git git push -u origin main
-"# teste_pingador"  
+``` 
